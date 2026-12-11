@@ -1,2 +1,5 @@
 body{background: white;}
-header{background-color: maroon;}
+header{
+    color: azure;
+    background-color: maroon;
+}
